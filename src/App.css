@@ -1,0 +1,36 @@
+/* Remove default React logo styling completely */
+.App-logo {
+  display: none; /* Hides the spinning React logo */
+}
+
+/* Navbar Brand Logo */
+.navbar-logo {
+  height: 45px;   /* Fixed size */
+  width: auto;
+  border-radius: 6px;
+  margin-right: 8px;
+}
+
+.navbar-brand-text {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #fff;
+  vertical-align: middle;
+}
+
+/* Navbar Links */
+.navbar-links .nav-link {
+  font-size: 1rem;
+  color: #f8f9fa !important;
+  margin-left: 20px;
+  transition: color 0.3s ease;
+}
+
+.navbar-links .nav-link:hover {
+  color: #61dafb !important;
+}
+
+.cart-icon {
+  font-size: 1.2rem;
+  margin-right: 5px;
+}
